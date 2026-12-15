@@ -1,0 +1,11 @@
+# Afterburn-inspired visual effects for omarchy-theme-nodaysidle-machina
+rotate_speed = 0
+glow_range = 10
+glow_power = 3
+glow_alpha = "38"
+dim = 0.07
+cursor_fx = "mecha"
+ember_style = "spark"
+ember_flare = "F8FAFC"
+ember_ember = "CBD5E1"
+ember_rust = "64748B"
