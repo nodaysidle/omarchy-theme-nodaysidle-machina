@@ -15,11 +15,11 @@ active-border            = "#E2E8F0"
 active-border-foreground = "#FFFFFF"
 
 [controls]
-normal-color        = "#475569"
+normal-color        = "#516177"
 normal-fill-alpha   = 0.08
-normal-border       = "#242832"
+normal-border       = "#566078"
 normal-border-width = 1
-normal-border-alpha = 0.60
+normal-border-alpha = 1.0
 
 hover-cursor-color        = "#E2E8F0"
 hover-cursor-fill-alpha   = 0.16
@@ -49,15 +49,15 @@ base-size = 11
 background       = "#0E1013"
 background-alpha = 0.96
 text             = "#F8FAFC"
-border           = "#475569"
-border-alpha     = 0.70
+border           = "#516177"
+border-alpha     = 1.0
 
 [tooltip]
 background       = "#090A0D"
 background-alpha = 0.98
 text             = "#E2E8F0"
-border           = "#242832"
-border-alpha     = 0.80
+border           = "#545D74"
+border-alpha     = 1.0
 
 [notifications]
 background       = "#0E1013"
@@ -65,7 +65,7 @@ background-alpha = 0.96
 text             = "#F8FAFC"
 border           = "#CBD5E1"
 border-alpha     = 0.85
-urgency-low      = "#475569"
+urgency-low      = "#516177"
 urgency-normal   = "#E2E8F0"
 urgency-critical = "#F43F5E"
 
@@ -73,8 +73,8 @@ urgency-critical = "#F43F5E"
 background       = "#0E1013"
 background-alpha = 0.94
 text             = "#F8FAFC"
-border           = "#242832"
-border-alpha     = 0.70
+border           = "#566078"
+border-alpha     = 1.0
 fill             = "#E2E8F0"
 
 [corgi]
