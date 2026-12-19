@@ -22,7 +22,7 @@ set -g fish_color_selection --background=242832
 set -g fish_color_search_match --background=242832
 set -g fish_color_operator e2e8f0
 set -g fish_color_escape cbd5e1
-set -g fish_color_autosuggestion 475569
+set -g fish_color_autosuggestion 6b7f9b
 EOF
 
   # 2. Update universal fish variables for active sessions
@@ -41,7 +41,7 @@ EOF
       set -U fish_color_search_match --background=242832
       set -U fish_color_operator e2e8f0
       set -U fish_color_escape cbd5e1
-      set -U fish_color_autosuggestion 475569
+      set -U fish_color_autosuggestion 6b7f9b
     " >/dev/null 2>&1 || true
   fi
 
